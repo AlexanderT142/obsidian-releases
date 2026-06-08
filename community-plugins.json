@@ -31774,7 +31774,7 @@
   },
   {
     "id": "local-pdf-annotator",
-    "name": "Local PDF Annotator",
+    "name": "PDF Annotator",
     "author": "Tianchen Hao",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Read PDFs, highlight passages, place page notes, and manage searchable margin annotations stored as local Markdown sidecars.",
     "repo": "alexandert142/Alex-annotator"
